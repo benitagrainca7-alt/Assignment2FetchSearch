@@ -1,0 +1,14 @@
+Assignment 2 – Fetch and Search
+
+Project Name: Recipe Finder
+
+Framework: React Native + Expo
+
+Programming Language: JavaScript
+
+Navigation: React Navigation
+
+API: TheMealDB
+
+GitHub Repository:
+https://github.com/benitagrainca7-alt/Assignment2FetchSearch
